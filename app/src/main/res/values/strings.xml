@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Log_In_Activity</string>
+    <string name="login_activity">Login Activity</string>
+    <string name="welcome_activity">Welcome Activity</string>
+    <string name="please_enter_your_username_and_password_below_to_login">Please enter your username and password below to login:</string>
+    <string name="enter_your_username">Enter your username:</string>
+    <string name="enter_your_password">Enter your password:</string>
+    <string name="login">LOGIN</string>
+    <string name="welcome_message">Welcome!</string>
+    <string name="login_successful">You have successfully logged in.</string>
+</resources>
